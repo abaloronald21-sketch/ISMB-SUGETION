@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Faire une suggestion | Institut</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="suggestion.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <img src="image1.jpeg" alt="Logo">
+
+                <div class="logo-text">
+
+                    <h2>INSTITUT</h2>
+
+                    <span>Boîte à Suggestions</span>
+
+                </div>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Accueil</a></li>
+
+                <li><a href="suggestion.html" class="active">Suggestion</a></li>
+
+                
+                
+
+                <li><a href="apropos.html">À propos</a></li>
+
+            </ul>
+
+            <div class="menu-btn">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= SECTION ================= -->
+
+    <section class="suggestion-section">
+
+        <!-- Partie gauche -->
+
+        <div class="left-panel">
+
+            <h1>Votre voix est importante</h1>
+
+            <p>
+
+                Cette plateforme permet aux parents d'élèves,
+                étudiants et enseignants de proposer des idées
+                afin d'améliorer notre établissement.
+
+            </p>
+
+            <div class="infos">
+
+                <div>
+
+                    <i class="fa-solid fa-lightbulb"></i>
+
+                    <span>Proposez vos idées.</span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-users"></i>
+
+                    <span>Construisons ensemble.</span>
+
+                </div>
+
+                <div>
+
+                    <i class="fa-solid fa-school"></i>
+
+                    <span>Améliorons notre école.</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Formulaire -->
+
+        <div class="form-container">
+
+            <form id="formSuggestion">
+
+                <h2>Déposer une suggestion</h2>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    <input type="text" id="nom" name="nom" placeholder="Nom" required>
+
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-user"></i>
+
+                    <input type="text" id="prenom" name="prenom" placeholder="Prénom" required>
+
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-user-graduate"></i>
+
+                    <select id="type" name="type" required>
+
+                        <option value="">Type d'utilisateur</option>
+
+                        <option>Étudiant</option>
+
+                        <option>Parent d'élève</option>
+
+                        <option>Enseignant</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <input type="email" id="email" name="email"
+                        placeholder="Adresse e-mail (facultatif)">
+
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    <input type="tel" id="telephone" name="telephone"
+                        placeholder="Téléphone (facultatif)">
+
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-layer-group"></i>
+
+                    <select id="categorie" name="categorie" required>
+
+                        <option value="">Catégorie</option>
+
+                        <option>Administration</option>
+                        <option>etudiants</option>
+
+                        <option>Enseignement</option>
+
+                        <option>Infrastructures</option>
+
+                        <option>Bibliothèque</option>
+
+                        <option>Sécurité</option>
+
+                        <option>Hygiène</option>
+
+                        <option>Autres</option>
+
+                    </select>
+
+                </div>
+
+                <div class="input-box">
+
+                    <i class="fa-solid fa-tag"></i>
+
+                    <input type="text" id="objet" name="objet"
+                        placeholder="Objet de la suggestion" required>
+
+                </div>
+
+                <div class="textarea-box">
+
+                    <textarea id="message" name="message"
+                        placeholder="Écrivez votre suggestion ici..."
+                        rows="6" required></textarea>
+
+                </div>
+
+                <div class="buttons">
+
+                    <button type="submit" class="btn btn-orange">
+
+                        <i class="fa-solid fa-paper-plane"></i>
+
+                        Envoyer
+
+                    </button>
+
+                    <button type="reset" class="btn btn-blue">
+
+                        Réinitialiser
+
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <div id="toast" class="toast">
+
+        Message
+
+    </div>
+
+    <!-- EMAILJS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script>
+
+        emailjs.init({
+
+            publicKey: "DNXrT1_4xoSwWIz1A"
+
+        });
+
+    </script>
+
+    <script src="script.js"></script>
+    <script src="suggestion.js"></script>
+
+</body>
+
+</html>
